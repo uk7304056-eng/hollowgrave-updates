@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "label": "Hide flashlight safe",
+  "mode": "overlay",
+  "packageUrl": "https://github.com/uk7304056-eng/hollowgrave-updates/releases/download/v1.0.0/hollowgrave-game-1.0.0.zip",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "size": 1,
+  "deleteFiles": [],
+  "changedFiles": []
+}
