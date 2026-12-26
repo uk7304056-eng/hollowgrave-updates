@@ -1,14 +1,16 @@
 {
-  "version": "1.0.1",
-  "build": 2,
-  "label": "Bathroom walls fixed",
+  "version": "1.0.2",
+  "build": 3,
+  "label": "Credits fixed",
   "mode": "overlay",
-  "packageUrl": "https://raw.githubusercontent.com/uk7304056-eng/hollowgrave-updates/main/updates/hollowgrave-game-1.0.1.zip",
-  "sha256": "bcee350f88a7453bf28585a1e75ceb22efdba54a4e487bcc1d98396b2b95ebba",
-  "size": 524687,
+  "packageUrl": "https://raw.githubusercontent.com/uk7304056-eng/hollowgrave-updates/main/updates/hollowgrave-game-1.0.2.zip",
+  "sha256": "7eb376e8fd4c40e8abf2782f1430ef89ec533eb38f53f7c237ad8b3cab9ef813",
+  "size": 536952,
   "deleteFiles": [],
   "changedFiles": [
     "index.html",
-    "update-version.json"
+    "CREDITS.txt",
+    "update-version.json",
+    "credits-----fixed-1.0.2-note.txt"
   ]
 }
